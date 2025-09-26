@@ -87,17 +87,17 @@ const AboutInnovator = () => {
 
               {/* Personal Details */}
               <div className="space-y-6 mb-10" data-aos="fade-up" data-aos-delay="100">
-                <div className="grid gap-6">
-                  <div className="bg-blue-50 p-6 rounded-2xl inline-block">
+                <div className="grid gap-6  w-full ">
+                  <div className="bg-blue-50 p-6 rounded-2xl  w-56 ">
                     <p className="text-xl whitespace-nowrap">
                       <span className="font-semibold text-blue-800 block mb-2">Focus Area</span>
                       <span className="text-gray-600">Renewable Energy</span>
                     </p>
                   </div>
-                  <div className="bg-blue-50 p-6 rounded-2xl inline-block">
-                    <p className="text-xl whitespace-nowrap">
+                  <div className="bg-blue-50 p-6 rounded-2xl inline-block w-56">
+                    <p className="text-xl whitespace-nowrap ">
                       <span className="font-semibold text-blue-800 block mb-2">Location</span>
-                      <span className="text-gray-600">Sekondi, Western Region, Ghana</span>
+                      <span className="text-gray-600 text-wrap">Sekondi, Western Region, Ghana</span>
                     </p>
                   </div>
                 </div>
@@ -120,17 +120,17 @@ const AboutInnovator = () => {
 
               {/* Enhanced Social Links */}
               <div 
-                className="flex items-center space-x-6 pt-8 border-t border-gray-200"
+                className=" justify-center space-x-3 pt-8 flex-col border-t border-gray-200"
                 data-aos="fade-up"
                 data-aos-delay="200"
               >
-                <span className="text-xl font-semibold text-blue-800">Connect With Me:</span>
-                <div className="flex space-x-4">
+                <span className="text-xl mb-4 font-semibold text-blue-800">Connect With Me:</span>
+               <div className="flex space-x-1 mt-4">
                   {socialLinks.map((social, index) => (
                     <a 
                       key={index}
                       href={social.url} 
-                      className="p-3 bg-blue-50 hover:bg-red-500 hover:text-white rounded-full transition-all duration-300 text-2xl"
+                      className="p-1 bg-blue-50 hover:bg-red-500 hover:text-white rounded-full transition-all duration-300 text-2xl"
                       aria-label={social.label}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -138,8 +138,9 @@ const AboutInnovator = () => {
                       {social.icon}
                     </a>
                   ))}
-                </div>
+                </div> 
               </div>
+              
             </div>
           </div>
         </div>

@@ -5,7 +5,7 @@ import Footer from '../components/Footer';
 
 const RootLayout = () => {
   return (
-    <div>
+    <div className="pt-12">
      <Navbar />
      <Outlet />
      <Footer />   
