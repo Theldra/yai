@@ -48,7 +48,7 @@ const Navbar = () => {
             role="navigation"
             aria-label="Main navigation"
         >
-            <div className="container mx-auto px-2 relative">
+            <div className="container mx-auto px-6 relative">
                 <div className="flex justify-between items-center py-1">
                     <Link 
                         to="/" 
@@ -58,16 +58,16 @@ const Navbar = () => {
                     >
                         <div 
                             data-aos="fade-right"
-                            className="flex items-center space-x-2"
+                            className="flex items-center space-x-2 p-[5px] "
                         >
                             <img 
                                 src={logo} 
                                 alt="E-Power Construction Logo" 
-                                className="h-8 md:h-10 w-auto"
+                                className="h-8 md:h-10 w-auto "
                                 width="40"
                                 height="40"
                             />
-                            <span className="text-base md:text-lg font-bold text-white">
+                            <span className="text-base md:text-lgfont-bold text-white">
                                 E-Powers
                                 <span className="hidden md:inline"> Construction</span>
                             </span>
@@ -103,7 +103,7 @@ const Navbar = () => {
                 {isMenuOpen && (
                     <div 
                         id="mobile-menu"
-                        className="fixed inset-0 top-[42px] bg-gradient-to-r from-blue-800 to-blue-900 z-40"
+                        className="absolute top-full left-0 w-full bg-gradient-to-r from-blue-600 to-blue-800 flex flex-col md:hidden"
                         role="menu"
                         aria-label="Mobile navigation"
                     >

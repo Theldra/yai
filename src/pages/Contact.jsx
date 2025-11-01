@@ -86,12 +86,13 @@ const Contact = () => {
         >
           <div className="flex flex-col md:flex-row">
             {/* Contact Information */}
-            <div className="md:w-2/5 bg-blue-800 p-8 text-white" role="complementary" aria-label="Contact details">
+            <div className="md:w-2/5 bg-blue-800 border p-8 text-white" role="complementary" aria-label="Contact details">
               <h2 className="text-3xl font-bold mb-8" data-aos="fade-right" role="heading" aria-level="2">Contact Us</h2>
               <div className="space-y-6">
+
                 <div className="flex items-center space-x-4" data-aos="fade-right" data-aos-delay="100" role="group" aria-label="Phone contact">
                   <div className="bg-blue-700 p-3 rounded-full" aria-hidden="true">
-                    <FaPhoneAlt className="text-white text-xl" />
+                    <FaPhoneAlt className="text-white text-sm" />
                   </div>
                   <div>
                     <h3 className="font-semibold" role="heading" aria-level="3">Phone</h3>
@@ -109,7 +110,7 @@ const Contact = () => {
                 
                 <div className="flex items-center space-x-4" data-aos="fade-right" data-aos-delay="200" role="group" aria-label="Email contact">
                   <div className="bg-blue-700 p-3 rounded-full" aria-hidden="true">
-                    <FaEnvelope className="text-white text-xl" />
+                    <FaEnvelope className="text-white text-sm" />
                   </div>
                   <div>
                     <h3 className="font-semibold" role="heading" aria-level="3">Email</h3>
@@ -117,7 +118,7 @@ const Contact = () => {
                       <a 
                         href="mailto:epowersconstruction@gmail.com" 
                         aria-label="Email us at epowersconstruction@gmail.com"
-                        className="hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-blue-800 rounded"
+                        className="break-all hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-blue-800 rounded "
                       >
                         epowersconstruction@gmail.com
                       </a>
@@ -136,9 +137,9 @@ const Contact = () => {
                 </div>
               </div>
 
-              <div className="mt-12 pt-8 border-t border-blue-800" data-aos="fade-up" role="region" aria-label="Social media links">
+              {/* <div className="mt-12 pt-8 border-t border-blue-800" data-aos="fade-up" role="region" aria-label="Social media links">
                 <h3 className="font-semibold mb-6" role="heading" aria-level="3">Connect With Us</h3>
-                <div className="flex flex-wrap gap-4" role="list">
+                <div className="flex flex-wrap gap-4 " role="list">
                   {socialLinks.map((social, index) => (
                     <a 
                       key={index}
@@ -157,7 +158,7 @@ const Contact = () => {
                     </a>
                   ))}
                 </div>
-              </div>
+              </div> */}
             </div>
 
             {/* Contact Form */}

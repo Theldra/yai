@@ -76,11 +76,13 @@ const Footer = () => {
                 <FaPhoneAlt className="text-red-500 text-base" />
                 <span className="text-blue-200 text-base">+233 (0) 592 812 035</span>
               </li>
+              
+              
               <li className="flex items-center space-x-3">
                 <FaEnvelope className="text-red-500 text-base" />
-                <span className="text-blue-200 text-base">info@epowerconstruction.com</span>
+                <span className="text-blue-200 text-base break-all">info@epowerconstruction.com</span>
               </li>
-              <li className="flex items-center space-x-3">
+              <li className="flex items-center space-x-3 ">
                 <FaMapMarkerAlt className="text-red-500 text-base" />
                 <span className="text-blue-200 text-base">Sekondi, Western Region, Ghana</span>
               </li>
